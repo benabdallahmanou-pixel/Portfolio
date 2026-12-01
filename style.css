@@ -832,19 +832,6 @@ button:hover {
     color: #927b88;
     font-size: 13px;
     margin-top: 12px;}
-@media screen and(max-width:600px) {
-    nav{
-        flex-direction:column;
-    }
-    .cards{
-        grid-column: 1 fr;
-    }
-}
-@media screen and(max-width:900px){
-    .cards{
-        grid-template-columns: repeat(2, 1 fr);
-    }
-}
 .error-message {
     color: #d95375;
     font-size: 13px;
@@ -872,33 +859,180 @@ button:hover {
     text-align: center;
     font-weight: bold;
 }
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+@media screen and (max-width: 900px) {
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .activity-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Mobile phones */
 @media screen and (max-width: 768px) {
 
     body {
         width: 100%;
-        margin: 0;
+        overflow-x: hidden;
     }
 
+    /* Header and navigation */
     header {
         flex-direction: column;
-        text-align: center;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
     }
 
-    nav {
-        flex-direction: column;
+    .title {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    header > a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    /* Titles */
+    h1 {
+        font-size: 40px;
+    }
+
+    .intro h1 {
+        font-size: 35px;
+    }
+
+    .projects h2 {
+        font-size: 38px;
+    }
+
+    /* Sections */
+    .section {
+        padding: 35px 15px;
+    }
+
+    .intro,
+    .intro2,
+    .intro3 {
+        padding: 50px 15px;
+    }
+
+    .presentation {
+        margin: 20px 10px;
+        padding: 35px 15px;
+    }
+
+    /* Skills */
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Languages */
+    .language-container {
+        flex-wrap: wrap;
+        padding: 0 10px;
+    }
+
+    .language-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Timeline */
+    .timeline {
+        width: 100%;
+        padding-left: 25px;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+
+    /* Activities */
+    .activity-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Projects */
+    .projects-section {
+        padding: 30px 15px 50px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img {
+        height: auto;
+    }
+
+    .tags {
+        flex-wrap: wrap;
+    }
+
+    /* Carousel */
+    .carrousel {
+        flex-wrap: wrap;
+        gap: 10px;
     }
 
     .cards {
         grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 280px;
     }
 
+    /* Contact */
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 20px 12px 40px;
+        gap: 20px;
+    }
+
+    .contactform,
+    .contact-info {
+        padding: 22px 15px;
+        min-width: 0;
+    }
+
+    .input-group {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
     footer {
         width: 100%;
+        padding: 20px 10px;
     }
 
+    .social img {
+        width: 40px;
+        height: 50px;
+    }
+
+    /* Images */
     img {
         max-width: 100%;
-        height: auto;
     }
 
 }
