@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Index</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
     <div id="haut"></div>
@@ -34,37 +35,36 @@
              My goal is to become a skilled developer and turn my ideas into reality.
         </p>
         </div>
-        
-            <h2>My Projects</h2>
-
+        <h2>My Projects</h2>
+        <div class="carrousel">
+            <button onclick="precedent()">Previous</button>
             <div class="cards">
-
-                <div class="card">
+                <div class="card" id="card1">
                     <img src="it.png" alt="Project 1">
                     <h3>My First Website</h3>
                     <a href="realisations.html">*</a>
                 </div>
-
-                <div class="card">
+                <div class="card" id="card2">
                     <img src="programmation.png" alt="Project 2">
                     <h3>Python and C Projects</h3>
                     <a href="https://classroom.google.com/c/ODkyNjYwMjgzMjY0">*</a>
                 </div>
-
-                <div class="card">
+                <div class="card" id="card3">
                     <img src="time.png" alt="Project 3">
                     <h3>Developpement Web</h3>
                     <a href="https://classroom.google.com/c/ODk1NTAwNjQ1NDIz">*</a>
                 </div>
             </div>
-            <a href="contact.html" class="btn-contact">Contact Me</a>
-        </section>
+            <button onclick="suivant()">Next</button>
+        </div>
+        <a href="contact.html" class="btn-contact">Contact Me</a>
+    </section>
     <footer>
         <p>© 2026 Imen Ben Abdallah. All rights reserved.</p>
         <div class="social">
             <a href="https://github.com/benabdallahmanou-pixel"target="_blank"><img src="github.jpg" alt="github logo" class="contact"></a>
             <a href="https://www.instagram.com/imen_ben_abdallah2"target="_blank"><img src="insta (2).jpg" alt="insta logo" class="contact"></a>
-            <a href="https://www.facebook.com/Imen Ben Abdallah"target="_blank"><img src="face.jpg" alt="face logo" class="contact"></a>
+            <a href="https://www.facebook.com/share/155hmGps7xq/?mibextid=wwXIfr"target="_blank"><img src="face.jpg" alt="face logo" class="contact"></a>
         </div>
         <p>Designed with ♡ by Imen Ben Abdallah</p>
         <a href="#haut" class="top-link">Back to Top ↑</a>

@@ -1,3 +1,4 @@
+//formulaire:
 function verifier() {
 
     let nom = document.getElementById("nom").value;
@@ -7,7 +8,7 @@ function verifier() {
     let message = document.getElementById("message").value;
 
     let valide = true;
-
+    //nom:
     if (nom == "") {
         document.getElementById("erreurNom").innerHTML =
         "Last name is required";
@@ -16,7 +17,7 @@ function verifier() {
     else {
         document.getElementById("erreurNom").innerHTML = "";
     }
-
+    //prenom:
     if (prenom == "") {
         document.getElementById("erreurPrenom").innerHTML =
         "First name is required";
@@ -25,7 +26,7 @@ function verifier() {
     else {
         document.getElementById("erreurPrenom").innerHTML = "";
     }
-
+    //email:
     if (email == "") {
         document.getElementById("erreurEmail").innerHTML =
         "Email is required";
@@ -39,7 +40,7 @@ function verifier() {
     else {
         document.getElementById("erreurEmail").innerHTML = "";
     }
-
+    //objet:
     if (objet == "") {
         document.getElementById("erreurObjet").innerHTML =
         "Please choose a subject";
@@ -48,7 +49,7 @@ function verifier() {
     else {
         document.getElementById("erreurObjet").innerHTML = "";
     }
-
+    //message:
     if (message == "") {
         document.getElementById("erreurMessage").innerHTML =
         "Message is required";
@@ -62,15 +63,58 @@ function verifier() {
     else {
         document.getElementById("erreurMessage").innerHTML = "";
     }
-
+    //feedback:
     if (valide == true) {
 
         document.getElementById("feedback").innerHTML =
         "Your message has been sent successfully!";
 
         document.getElementById("contactForm").reset();
-
     }
-
     return false;
 }
+//Caroussel:
+var position = 1;//nb de card
+function suivant()
+{
+    if (position == 1)
+    {
+        document.getElementById("card1").style.display = "none";
+        document.getElementById("card2").style.display = "block";
+        position = 2;
+    }
+    else if (position == 2)
+    {
+        document.getElementById("card2").style.display = "none";
+        document.getElementById("card3").style.display = "block";
+        position = 3;
+    }
+    else
+    {
+        document.getElementById("card3").style.display = "none";
+        document.getElementById("card1").style.display = "block";
+        position = 1;
+    }
+}
+function precedent()
+{
+    if (position == 1)
+    {
+        document.getElementById("card1").style.display = "none";
+        document.getElementById("card3").style.display = "block";
+        position = 3;
+    }
+    else if (position == 3)
+    {
+        document.getElementById("card3").style.display = "none";
+        document.getElementById("card2").style.display = "block";
+        position = 2;
+    }
+    else
+    {
+        document.getElementById("card2").style.display = "none";
+        document.getElementById("card1").style.display = "block";
+        position = 1;
+    }
+}
+
