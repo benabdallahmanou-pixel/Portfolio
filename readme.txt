@@ -33,3 +33,6 @@ J'ai étudié le fonctionnement des conditions JavaScript et effectué plusieurs
 
 Ces difficultés m'ont permis d'améliorer mes compétences en HTML, CSS et JavaScript,
 ainsi que ma capacité à chercher des solutions et à corriger mes propres erreurs.
+***Lien du site web sur Github Pages :
+    Vous pouvez consulter mon portfolio en ligne à travers le lien suivant:
+     https://benabdallahmanou-pixel.github.io/Portfolio/
